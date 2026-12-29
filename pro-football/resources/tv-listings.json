@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "games": {
+    "16-HOU@PHI": ["KTRK", "WTXF"],
+    "16-GB@CHI": ["WGBA", "WTMJ", "WMAQ"],
+    "16-BUF@DEN": ["WGRZ", "KUSA"],
+    "16-CIN@IND": ["WLWT", "WRTV"],
+    "16-WSH@MIN": ["WTTG", "KMSP"],
+    "16-CAR@PIT": ["WTTG"],
+    "16-CLE@BAL": ["WUSA"],
+    "17-BAL@CIN": ["WCPO"],
+    "17-KC@LAC": ["KSHB", "KNBC"]
+  }
+}

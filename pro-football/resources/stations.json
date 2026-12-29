@@ -1,0 +1,49 @@
+{
+  "areas": {
+    "Washington": [
+      "Washington, District of Columbia", "District of Columbia, District of Columbia",
+      "Montgomery County, Maryland", "Prince George's County, Maryland", "Frederick County, Maryland",
+      "Charles County, Maryland", "Calvert County, Maryland",
+      "Fairfax County, Virginia", "Arlington County, Virginia", "Loudoun County, Virginia",
+      "Prince William County, Virginia", "Stafford County, Virginia", "Fauquier County, Virginia",
+      "Alexandria, Virginia", "Fairfax, Virginia", "Falls Church, Virginia",
+      "Manassas, Virginia", "Manassas Park, Virginia"
+    ],
+    "Houston": ["Harris County, Texas", "Fort Bend County, Texas", "Montgomery County, Texas", "Brazoria County, Texas", "Galveston County, Texas"],
+    "Philadelphia": [
+      "Philadelphia County, Pennsylvania", "Bucks County, Pennsylvania", "Chester County, Pennsylvania",
+      "Delaware County, Pennsylvania", "Montgomery County, Pennsylvania",
+      "Burlington County, New Jersey", "Camden County, New Jersey", "Gloucester County, New Jersey",
+      "New Castle County, Delaware"
+    ],
+    "Green Bay": ["Brown County, Wisconsin", "Outagamie County, Wisconsin", "Winnebago County, Wisconsin", "Calumet County, Wisconsin", "Door County, Wisconsin", "Kewaunee County, Wisconsin", "Oconto County, Wisconsin"],
+    "Milwaukee": ["Milwaukee County, Wisconsin", "Waukesha County, Wisconsin", "Ozaukee County, Wisconsin", "Washington County, Wisconsin", "Racine County, Wisconsin", "Kenosha County, Wisconsin"],
+    "Chicago": ["Cook County, Illinois", "DuPage County, Illinois", "Lake County, Illinois", "Will County, Illinois", "Kane County, Illinois", "McHenry County, Illinois", "Lake County, Indiana", "Porter County, Indiana"],
+    "Buffalo": ["Erie County, New York", "Niagara County, New York"],
+    "Denver": ["Denver County, Colorado", "Arapahoe County, Colorado", "Jefferson County, Colorado", "Adams County, Colorado", "Douglas County, Colorado", "Broomfield County, Colorado", "Boulder County, Colorado"],
+    "Cincinnati": ["Hamilton County, Ohio", "Butler County, Ohio", "Warren County, Ohio", "Clermont County, Ohio", "Boone County, Kentucky", "Kenton County, Kentucky", "Campbell County, Kentucky"],
+    "Indianapolis": ["Marion County, Indiana", "Hamilton County, Indiana", "Hendricks County, Indiana", "Johnson County, Indiana", "Boone County, Indiana", "Hancock County, Indiana"],
+    "Minneapolis": ["Hennepin County, Minnesota", "Ramsey County, Minnesota", "Dakota County, Minnesota", "Anoka County, Minnesota", "Washington County, Minnesota", "Scott County, Minnesota", "Carver County, Minnesota"],
+    "Kansas City": ["Jackson County, Missouri", "Clay County, Missouri", "Platte County, Missouri", "Cass County, Missouri", "Johnson County, Kansas", "Wyandotte County, Kansas"],
+    "Los Angeles": ["Los Angeles County, California", "Orange County, California", "Ventura County, California"]
+  },
+  "stations": {
+    "WTTG": { "name": "FOX 5", "network": "FOX", "area": "Washington" },
+    "WUSA": { "name": "CBS 9", "network": "CBS", "area": "Washington" },
+    "WRC": { "name": "NBC 4", "network": "NBC", "area": "Washington" },
+    "WJLA": { "name": "ABC 7", "network": "ABC", "area": "Washington" },
+    "KTRK": { "name": "ABC 13", "network": "ABC", "area": "Houston" },
+    "WTXF": { "name": "FOX 29", "network": "FOX", "area": "Philadelphia" },
+    "WGBA": { "name": "NBC 26", "network": "NBC", "area": "Green Bay" },
+    "WTMJ": { "name": "TMJ4", "network": "NBC", "area": "Milwaukee" },
+    "WMAQ": { "name": "NBC 5", "network": "NBC", "area": "Chicago" },
+    "WGRZ": { "name": "NBC 2", "network": "NBC", "area": "Buffalo" },
+    "KUSA": { "name": "9NEWS", "network": "NBC", "area": "Denver" },
+    "WLWT": { "name": "NBC 5", "network": "NBC", "area": "Cincinnati" },
+    "WCPO": { "name": "ABC 9", "network": "ABC", "area": "Cincinnati" },
+    "WRTV": { "name": "ABC 6", "network": "ABC", "area": "Indianapolis" },
+    "KMSP": { "name": "FOX 9", "network": "FOX", "area": "Minneapolis" },
+    "KSHB": { "name": "NBC 41", "network": "NBC", "area": "Kansas City" },
+    "KNBC": { "name": "NBC 4", "network": "NBC", "area": "Los Angeles" }
+  }
+}

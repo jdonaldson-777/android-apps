@@ -9,6 +9,9 @@
     "16-CAR@PIT": ["WTTG"],
     "16-CLE@BAL": ["WUSA"],
     "17-BAL@CIN": ["WCPO"],
-    "17-KC@LAC": ["KSHB", "KNBC"]
+    "17-KC@LAC": ["KSHB", "KNBC"],
+    "17-NYG@DAL": ["WTTG"],
+    "17-DET@CHI": ["WTTG"],
+    "17-SEA@CAR": ["WUSA"]
   }
 }
